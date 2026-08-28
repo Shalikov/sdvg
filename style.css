@@ -1,0 +1,134 @@
+/* Базовые стили */
+body {
+  background-image: url("gg.png");
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.text {
+  color: white;
+  text-align: center;
+  margin-top: 50px; /* базовый отступ, будет меняться в медиа-запросах */
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: black;
+  border-radius: 10px;
+  opacity: 0.7;
+  padding: 10px 20px;
+  width: 90%;
+  max-width: 800px;
+  margin: 40px auto 0; /* центрируем и задаём отступ сверху */
+  box-sizing: border-box;
+}
+
+.menu {
+  color: white;
+  font-size: 16px;
+}
+
+.search {
+  border-radius: 10px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* чтобы блоки переносились на мобильных */
+  padding: 20px;
+}
+
+.block {
+  background-color: white;
+  color: gray; /* исправлена опечатка grat → gray */
+  border-radius: 8px;
+  padding: 20px;
+  width: 250px;
+  margin: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+button {
+  background-color: lightgreen;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.footer{
+  margin-top: 100px;
+  color: gray;
+  text-align: center;
+}
+/* Планшеты и небольшие ноутбуки (от 768px) */
+@media (min-width: 768px) {
+  .text {
+    margin-top: 100px;
+  }
+  
+  .bar {
+    width: 80%;
+  }
+}
+
+/* Ноутбуки и большие экраны (от 1024px) */
+@media (min-width: 1024px) {
+  .text {
+    margin-top: 150px;
+  }
+  
+  .bar {
+    width: 70%;
+  }
+}
+
+/* Большие экраны (от 1280px) */
+@media (min-width: 1280px) {
+  .text {
+    margin-top: 200px;
+  }
+  
+  .bar {
+    width: 60%;
+  }
+}
+
+/* Мобильные устройства (до 414px) */
+@media (max-width: 414px) {
+  .text {
+    margin-top: 80px;
+    font-size: 18px;
+  }
+
+  .bar {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    opacity: 0.9;
+  }
+
+  .menu {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .search {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .block {
+    width: 100%;
+    max-width: 300px;
+    margin: 10px auto;
+  }
+}
